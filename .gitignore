@@ -1,0 +1,87 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+.eggs/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Misc
+*.bak
+*.tmp
+*.temp
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Audio/media files (large)
+*.mp3
+*.wav
+*.webm
+*.ogg
+*.m4a
+
+# Database
+*.db
+*.sqlite3
+
+# Supabase
+.supabase/
+
+# Docker
+docker-compose.override.yml
+
+# Secrets (never commit these!)
+*.pem
+*.key
+credentials.json
+service-account.json
